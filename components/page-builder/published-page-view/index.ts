@@ -1,0 +1,1 @@
+export { PublishedPageView } from "./PublishedPageView";
